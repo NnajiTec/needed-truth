@@ -1,0 +1,19 @@
+# Raw source archives and large binaries (exceed GitHub limits / keep repo clean)
+*.pdf
+*.zip
+*.pdx
+*.log
+~$*
+ALLNTs/
+NT_VOLUMES/
+
+# Generated SQLite knowledge base (117.3 MB - exceeds GitHub 100 MB limit)
+# Rebuild locally with: python build_study_kb.py
+study_kb/
+
+# Scratch / pilot outputs & caches
+output_pilot/
+__pycache__/
+*.pyc
+.venv/
+venv/

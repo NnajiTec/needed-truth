@@ -1,0 +1,3 @@
+{
+  "_comment": "Add manual metadata overrides keyed by article id (e.g. '1932-04-extracts') or filename (e.g. '1932-04-extracts.html'). Supported fields: author, group, title. These will never be overwritten when re-running extract_archive.py."
+}

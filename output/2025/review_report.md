@@ -1,0 +1,54 @@
+# Review Report: Needed Truth Volume 132 (2025)
+- **Source:** Pre-extracted HTML & `index.json`
+- **Detected Articles:** 48
+
+## Articles
+
+- **Moses, My Servant: Shepherd** (`2025-01-moses-my-servant-shepherd.html`) — Author: `Grierson, Gilbert` | Group: `Moses, My Servant` | Month: 1 | Pages: Issue 1
+- **The Teaching of Jesus in Parables: Lost & Found** (`2025-01-the-teaching-of-jesus-in-parables-lost-found.html`) — Author: `Hickling, Giles` | Group: `The Teaching of Jesus in Parables` | Month: 1 | Pages: Issue 1
+- **Understanding the Will of God: His Decretive Will** (`2025-01-understanding-the-will-of-god-his-decretive-will.html`) — Author: `Johnston, Brian` | Group: `Understanding the Will of God` | Month: 1 | Pages: Issue 1
+- **Christlikeness: Impartiality** (`2025-01-christlikeness-impartiality.html`) — Author: `Schleyer, Graham` | Group: `Christlikeness` | Month: 1 | Pages: Issue 1
+- **The Lesser Practised Disciplines of Godliness: Silence & Solitude** (`2025-01-the-lesser-practised-disciplines-of-godliness-silence-solitude.html`) — Author: `Woods, David` | Group: `The Lesser Practised Disciplines of Godliness` | Month: 1 | Pages: Issue 1
+- **Countercultural: Scriptural Humility in the “Me Generation”** (`2025-01-countercultural-scriptural-humility-in-the-me-generation.html`) — Author: `Jones, Sam` | Group: `Countercultural` | Month: 1 | Pages: Issue 1
+- **God's Spiritual House - Christ & Us: Christ & Us SON OVER & SERVANTS** (`2025-01-gods-spiritual-house-christ-us-christ-us-son-over-servants.html`) — Author: `Seddon, Andy` | Group: `God's Spiritual House - Christ & Us` | Month: 1 | Pages: Issue 1
+- **A Chipotle Church?** (`2025-01-a-chipotle-church.html`) — Author: `Jones, Martin` | Group: `Global Issues` | Month: 1 | Pages: Issue 1
+- **The Supremacy of Christ: Over Angels** (`2025-01-the-supremacy-of-christ-over-angels.html`) — Author: `Strachan, Ben` | Group: `The Supremacy of Christ` | Month: 1 | Pages: Issue 1
+- **Wisdom in Winning Souls: Introduction** (`2025-01-wisdom-in-winning-souls-introduction.html`) — Author: `Hydon, Geoff` | Group: `Wisdom in Winning Souls` | Month: 1 | Pages: Issue 1
+- **Honourable Women - Serving the Purposes of God: Ruth** (`2025-01-honourable-women-serving-the-purposes-of-god-ruth.html`) — Author: `Peers, Steve` | Group: `Honourable Women - Serving the Purposes of God` | Month: 1 | Pages: Issue 1
+- **Mission: India Update** (`2025-01-mission-india-update.html`) — Author: `Jones, Craig` | Group: `Mission` | Month: 1 | Pages: Issue 1
+- **Moses, My Servant: Mediator** (`2025-04-moses-my-servant-mediator.html`) — Author: `Dickson, Roy` | Group: `Moses, My Servant` | Month: 4 | Pages: Issue 2
+- **The Teaching of Jesus in Parables: Who Is My Neighbour?** (`2025-04-the-teaching-of-jesus-in-parables-who-is-my-neighbour.html`) — Author: `Woods, David` | Group: `The Teaching of Jesus in Parables` | Month: 4 | Pages: Issue 2
+- **Understanding the Will of God: His Revealed Will** (`2025-04-understanding-the-will-of-god-his-revealed-will.html`) — Author: `Webster, David` | Group: `Understanding the Will of God` | Month: 4 | Pages: Issue 2
+- **Christlikeness: Meekness & Gentleness** (`2025-04-christlikeness-meekness-gentleness.html`) — Author: `Jarvis, Colin` | Group: `Christlikeness` | Month: 4 | Pages: Issue 2
+- **The Lesser Practised Disciplines of Godliness: Fasting** (`2025-04-the-lesser-practised-disciplines-of-godliness-fasting.html`) — Author: `Tugwell, Brian` | Group: `The Lesser Practised Disciplines of Godliness` | Month: 4 | Pages: Issue 2
+- **Countercultural: Togetherness in a Disembodied World** (`2025-04-countercultural-togetherness-in-a-disembodied-world.html`) — Author: `Andrews, Gareth` | Group: `Countercultural` | Month: 4 | Pages: Issue 2
+- **God's Spiritual House - Christ & Us: Christ & Us Great High Priest & Priests in a Priesthood** (`2025-04-gods-spiritual-house-christ-us-christ-us-great-high-priest-priests-in-a-priestho.html`) — Author: `McCabe, Stephen` | Group: `God's Spiritual House - Christ & Us` | Month: 4 | Pages: Issue 2
+- **How Do You Solve a Problem Like a Caesar?** (`2025-04-how-do-you-solve-a-problem-like-a-caesar.html`) — Author: `Jones, Martin` | Group: `Global Issues` | Month: 4 | Pages: Issue 2
+- **Wisdom in Winning Souls: A Hindu Perspective** (`2025-04-wisdom-in-winning-souls-a-hindu-perspective.html`) — Author: `Chandrasekeran, M.` | Group: `Wisdom in Winning Souls` | Month: 4 | Pages: Issue 2
+- **The Supremacy of Christ: Greater Than Moses** (`2025-04-the-supremacy-of-christ-greater-than-moses.html`) — Author: `Jones, Ben` | Group: `The Supremacy of Christ` | Month: 4 | Pages: Issue 2
+- **Honourable Women - Serving the Purposes of God: Abigail** (`2025-04-honourable-women-serving-the-purposes-of-god-abigail.html`) — Author: `Jones, Craig` | Group: `Honourable Women - Serving the Purposes of God` | Month: 4 | Pages: Issue 2
+- **Mission: The Philippines** (`2025-04-mission-the-philippines.html`) — Author: `Mag-usara, Geralde` | Group: `Mission` | Month: 4 | Pages: Issue 2
+- **Moses, My Servant: Prophet** (`2025-07-moses-my-servant-prophet.html`) — Author: `Allen, Phil` | Group: `Moses, My Servant` | Month: 7 | Pages: Issue 3
+- **The Teaching of Jesus in Parables: The Treasure and the Pearl** (`2025-07-the-teaching-of-jesus-in-parables-the-treasure-and-the-pearl.html`) — Author: `Palmer, Tom` | Group: `The Teaching of Jesus in Parables` | Month: 7 | Pages: Issue 3
+- **Understanding the Will of God: His Preferential Will** (`2025-07-understanding-the-will-of-god-his-preferential-will.html`) — Author: `Ntido, Fred` | Group: `Understanding the Will of God` | Month: 7 | Pages: Issue 3
+- **Christlikeness: Compassionate and Merciful** (`2025-07-christlikeness-compassionate-and-merciful.html`) — Author: `Shaw, Lennie` | Group: `Christlikeness` | Month: 7 | Pages: Issue 3
+- **The Lesser Practised Disciplines of Godliness: Simplicity** (`2025-07-the-lesser-practised-disciplines-of-godliness-simplicity.html`) — Author: `Williamson, Ira` | Group: `The Lesser Practised Disciplines of Godliness` | Month: 7 | Pages: Issue 3
+- **Countercultural: Lifelong Commitment vs. Instant Gratification** (`2025-07-countercultural-lifelong-commitment-vs-instant-gratification.html`) — Author: `Jones, Tony` | Group: `Countercultural` | Month: 7 | Pages: Issue 3
+- **God's Spiritual House - Christ & Us: Christ & Us KING AND SUBJECTS** (`2025-07-gods-spiritual-house-christ-us-christ-us-king-and-subjects.html`) — Author: `Brennan, Phil` | Group: `God's Spiritual House - Christ & Us` | Month: 7 | Pages: Issue 3
+- **Afflicting the Comfortable** (`2025-07-afflicting-the-comfortable.html`) — Author: `Jones, Martin` | Group: `Global Issues` | Month: 7 | Pages: Issue 3
+- **Wisdom in Winning Souls: A Buddhist Perspective** (`2025-07-wisdom-in-winning-souls-a-buddhist-perspective.html`) — Author: `Unknown` | Group: `Wisdom in Winning Souls` | Month: 7 | Pages: Issue 3
+- **The Supremacy of Christ: Greater Than Aaron** (`2025-07-the-supremacy-of-christ-greater-than-aaron.html`) — Author: `Seddon, Steve` | Group: `The Supremacy of Christ` | Month: 7 | Pages: Issue 3
+- **Honourable Women - Serving the Purposes of God: Mary, the Mother of Jesus** (`2025-07-honourable-women-serving-the-purposes-of-god-mary-the-mother-of-jesus.html`) — Author: `Hutchinson, Richard` | Group: `Honourable Women - Serving the Purposes of God` | Month: 7 | Pages: Issue 3
+- **Mission: South-east and Central Africa (Seca)** (`2025-07-mission-south-east-and-central-africa-seca.html`) — Author: `Kevin Beal and Topesa Issa` | Group: `Mission` | Month: 7 | Pages: Issue 3
+- **Moses, My Servant: Priest** (`2025-10-moses-my-servant-priest.html`) — Author: `Woods, Lindsay` | Group: `Moses, My Servant` | Month: 10 | Pages: Issue 4
+- **The Teaching of Jesus in Parables: Bearing Fruit** (`2025-10-the-teaching-of-jesus-in-parables-bearing-fruit.html`) — Author: `Johnston, Michael` | Group: `The Teaching of Jesus in Parables` | Month: 10 | Pages: Issue 4
+- **Understanding the Will of God: His Directive Will** (`2025-10-understanding-the-will-of-god-his-directive-will.html`) — Author: `Hydon, Geoff` | Group: `Understanding the Will of God` | Month: 10 | Pages: Issue 4
+- **Christlikeness: Patient & Forgiving** (`2025-10-christlikeness-patient-forgiving.html`) — Author: `Stanley, Jon` | Group: `Christlikeness` | Month: 10 | Pages: Issue 4
+- **The Lesser Practised Disciplines of Godliness: Memorisation and Meditation** (`2025-10-the-lesser-practised-disciplines-of-godliness-memorisation-and-meditation.html`) — Author: `McCarty, Alister` | Group: `The Lesser Practised Disciplines of Godliness` | Month: 10 | Pages: Issue 4
+- **Countercultural: Political Correctness Or Bold Testimony** (`2025-10-countercultural-political-correctness-or-bold-testimony.html`) — Author: `Smith, Karl` | Group: `Countercultural` | Month: 10 | Pages: Issue 4
+- **God's Spiritual House - Christ & Us: Christ & Us Chief Cornerstone and Living Stones** (`2025-10-gods-spiritual-house-christ-us-christ-us-chief-cornerstone-and-living-stones.html`) — Author: `Hickling, Stephen` | Group: `God's Spiritual House - Christ & Us` | Month: 10 | Pages: Issue 4
+- **Global Issues: Necks Question?** (`2025-10-global-issues-necks-question.html`) — Author: `Jones, Martin` | Group: `Global Issues` | Month: 10 | Pages: Issue 4
+- **Wisdom in Winning Souls: Atheism** (`2025-10-wisdom-in-winning-souls-atheism.html`) — Author: `Hydon, Geoff` | Group: `Wisdom in Winning Souls` | Month: 10 | Pages: Issue 4
+- **The Supremacy of Christ: Head of the Church** (`2025-10-the-supremacy-of-christ-head-of-the-church.html`) — Author: `Needham, James` | Group: `The Supremacy of Christ` | Month: 10 | Pages: Issue 4
+- **Honourable Women - Serving the Purposes of God: Mary Magdalene** (`2025-10-honourable-women-serving-the-purposes-of-god-mary-magdalene.html`) — Author: `Lithgow, Ian` | Group: `Honourable Women - Serving the Purposes of God` | Month: 10 | Pages: Issue 4
+- **Mission: Practical Disciple-making** (`2025-10-mission-practical-disciple-making.html`) — Author: `Editors` | Group: `Mission` | Month: 10 | Pages: Issue 4

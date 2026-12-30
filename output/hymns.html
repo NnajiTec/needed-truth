@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hymns in Needed Truth (PHSS)</title>
+  <style>
+    :root {
+      --bg: #fdfcf9;
+      --card: #ffffff;
+      --ink: #222222;
+      --muted: #5a6570;
+      --accent: #1f3a52;
+      --accent-soft: #e9eff5;
+      --border: #d8d2c5;
+      --highlight: #fff3cd;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.65;
+      color: var(--ink);
+      background: var(--bg);
+      margin: 0;
+      padding: 0;
+    }
+    .page-wrap {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 3rem;
+    }
+    nav.site-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.25rem;
+      align-items: center;
+      padding: 0.85rem 0;
+      margin-bottom: 1.25rem;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.95rem;
+    }
+    nav.site-nav a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    nav.site-nav a:hover,
+    nav.site-nav a.active {
+      text-decoration: underline;
+    }
+    header.page-header {
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 1rem;
+      margin-bottom: 1.5rem;
+    }
+    h1 {
+      color: var(--accent);
+      font-size: 2rem;
+      margin: 0 0 0.35rem 0;
+      line-height: 1.2;
+    }
+    h2 {
+      color: var(--accent);
+      font-size: 1.35rem;
+      margin: 0;
+    }
+    .subtitle {
+      color: var(--muted);
+      margin: 0;
+      font-size: 0.98rem;
+    }
+    .search-bar {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 1rem;
+      margin-bottom: 1.5rem;
+    }
+    .search-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      align-items: center;
+    }
+    .search-row input[type="search"] {
+      flex: 1 1 280px;
+      font-family: inherit;
+      font-size: 1rem;
+      padding: 0.55rem 0.75rem;
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      color: var(--ink);
+      background: #fff;
+    }
+    .search-row button {
+      font-family: inherit;
+      font-size: 0.95rem;
+      padding: 0.55rem 1rem;
+      border: 1px solid var(--accent);
+      border-radius: 4px;
+      background: var(--accent);
+      color: #fff;
+      cursor: pointer;
+    }
+    .search-row button.secondary {
+      background: var(--bg);
+      color: var(--accent);
+    }
+    .search-status {
+      margin: 0.65rem 0 0;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .search-status strong {
+      color: var(--accent);
+    }
+    .year-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-bottom: 1.5rem;
+    }
+    .year-pills a {
+      display: inline-block;
+      padding: 0.25rem 0.65rem;
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      background: var(--card);
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 0.88rem;
+    }
+    .year-pills a:hover {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+    }
+    section.year-section {
+      margin-bottom: 2rem;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      overflow: hidden;
+    }
+    .year-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.5rem;
+      padding: 0.85rem 1.15rem;
+      background: var(--accent-soft);
+      border-bottom: 1px solid var(--border);
+    }
+    .year-meta {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    table.article-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.95rem;
+    }
+    table.article-table th,
+    table.article-table td {
+      padding: 0.6rem 0.9rem;
+      border-bottom: 1px solid #ece7dc;
+      text-align: left;
+      vertical-align: top;
+    }
+    table.article-table th {
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      background: #faf8f4;
+    }
+    table.article-table tr:last-child td {
+      border-bottom: none;
+    }
+    table.article-table a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    table.article-table a:hover {
+      text-decoration: underline;
+    }
+    .muted {
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1rem;
+      margin-top: 1.5rem;
+    }
+    .nav-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 1.25rem;
+    }
+    .nav-card h2 {
+      font-size: 1.2rem;
+      margin-bottom: 0.4rem;
+    }
+    .nav-card p {
+      margin: 0 0 0.8rem;
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+    .nav-card a.btn {
+      display: inline-block;
+      padding: 0.45rem 0.9rem;
+      border-radius: 4px;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+    .nav-card a.btn:hover {
+      opacity: 0.92;
+    }
+    .hidden { display: none !important; }
+    footer.page-footer {
+      border-top: 1px solid var(--border);
+      margin-top: 2.5rem;
+      padding-top: 1rem;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+    </style>
+</head>
+<body>
+  <div class="page-wrap">
+    <nav class="site-nav" aria-label="Archive navigation">
+      <a href="index.html">Archive Home</a>
+      <a href="nt_by_year.html">NT by Year</a>
+      <a href="hymns.html" class="active">Hymns</a>
+      <a href="study.html">Study Q&amp;A</a>
+      <a href="scripture_audit.html">Scripture Audit</a>
+    </nav>
+
+    <header class="page-header">
+      <h1>Hymns in <em>Needed Truth</em></h1>
+      <p class="subtitle">34 standalone hymns printed in <em>Needed Truth</em> (including PHSS Hymn 474) &middot; Non-hymn poetry excluded</p>
+    </header>
+
+    <section class="search-panel">
+      <form id="hymn-search-form" class="search-row">
+        <input id="q" type="search" placeholder="Search by title, first line, tune, author, or PHSS number..." aria-label="Search hymns">
+        <select id="year-filter" aria-label="Filter by year">
+          <option value="">All Years</option>
+          <option value="1889">1889</option>
+          <option value="1899">1899</option>
+          <option value="1900">1900</option>
+          <option value="1901">1901</option>
+          <option value="1902">1902</option>
+          <option value="1903">1903</option>
+          <option value="1904">1904</option>
+          <option value="1917">1917</option>
+          <option value="1922">1922</option>
+          <option value="1928">1928</option>
+          <option value="1929">1929</option>
+          <option value="1930">1930</option>
+          <option value="1931">1931</option>
+          <option value="1941">1941</option>
+          <option value="1949">1949</option>
+          <option value="1950">1950</option>
+          <option value="1969">1969</option>
+          <option value="1988">1988</option>
+        </select>
+        <button type="button" id="reset-btn" class="btn-secondary">Reset</button>
+      </form>
+    </section>
+
+    <div id="results-count" class="results-meta"></div>
+    <ul id="hymn-list" class="article-list"></ul>
+
+    <footer class="page-footer">
+      <p>Offline archive navigation &middot; Standalone hymns from <em>Needed Truth</em>.</p>
+    </footer>
+  </div>
+
+  <script>
+    (function() {
+      const DATA = [{"id": "1889-03-because-i-may", "title": "Because I May", "author": "W. Blane", "tune": "", "phss_note": "", "year": 1889, "month": "March", "volume": 2, "pages": "41", "stanzas": 3, "first_line": "I THANK Thee, Lord, that I may live", "filename": "1889-03-because-i-may.html"}, {"id": "1899-05-he-led-them-forth-by-the-right-way", "title": "He Led Them Forth by the Right Way (Ps. 107:7)", "author": "W. G.", "tune": "", "phss_note": "", "year": 1899, "month": "May", "volume": 11, "pages": "120", "stanzas": 7, "first_line": "THINE is the Living God! O saint, awake", "filename": "1899-05-he-led-them-forth-by-the-right-way.html"}, {"id": "1899-11-ps-132-5-8-9", "title": "Ps. 132:5,8-9 (Oh! for the joy, to share the grace)", "author": "E. I.", "tune": "", "phss_note": "", "year": 1899, "month": "November", "volume": 11, "pages": "253–254", "stanzas": 10, "first_line": "OH! for the joy, to share the grace", "filename": "1899-11-ps-132-5-8-9.html"}, {"id": "1900-11-now-and-then", "title": "Now and Then (1 Cor. 13:9-12)", "author": "David Smith", "tune": "", "phss_note": "", "year": 1900, "month": "November", "volume": 12, "pages": "226", "stanzas": 6, "first_line": "IN the valley of the shadow,", "filename": "1900-11-now-and-then.html"}, {"id": "1901-05-a-song-in-the-night", "title": "A Song in the Night", "author": "A. F.", "tune": "Heber", "phss_note": "", "year": 1901, "month": "May", "volume": 13, "pages": "97", "stanzas": 6, "first_line": "O GRACIOUS God our Father, through Jesus Christ the Lord,", "filename": "1901-05-a-song-in-the-night.html"}, {"id": "1901-07-hymn-gathered-o-lord-unto-thee", "title": "Hymn (Gathered, O Lord, unto Thee)", "author": "E. J. O.", "tune": "AURELIA", "phss_note": "", "year": 1901, "month": "July", "volume": 13, "pages": "153", "stanzas": 4, "first_line": "GATHERED, O Lord, unto Thee,", "filename": "1901-07-hymn-gathered-o-lord-unto-thee.html"}, {"id": "1902-05-blessed-be-god", "title": "Blessed Be God", "author": "R. G. D.", "tune": "RETREAT", "phss_note": "", "year": 1902, "month": "May", "volume": 14, "pages": "105", "stanzas": 6, "first_line": "BLESSED be God Who gave His Son,", "filename": "1902-05-blessed-be-god.html"}, {"id": "1902-05-rejoice-in-the-lord", "title": "Rejoice in the Lord", "author": "R. G. D.", "tune": "ANTICIPATION", "phss_note": "", "year": 1902, "month": "May", "volume": 14, "pages": "115", "stanzas": 4, "first_line": "ALL ye saints that know the gladness", "filename": "1902-05-rejoice-in-the-lord.html"}, {"id": "1902-07-hymn-o-god-to-thee-our-voice-we-lift", "title": "Hymn (O God, to Thee our voice we lift)", "author": "C. B.", "tune": "", "phss_note": "", "year": 1902, "month": "July", "volume": 14, "pages": "162–163", "stanzas": 6, "first_line": "O God, to Thee our voice we lift", "filename": "1902-07-hymn-o-god-to-thee-our-voice-we-lift.html"}, {"id": "1902-09-teach-us-o-lord", "title": "Teach Us, O Lord", "author": "D. R.", "tune": "", "phss_note": "", "year": 1902, "month": "September", "volume": 14, "pages": "231", "stanzas": 5, "first_line": "GOD’S arm is strong All night and day long,", "filename": "1902-09-teach-us-o-lord.html"}, {"id": "1902-09-pleasure-and-treasure", "title": "Pleasure and Treasure", "author": "C. B.", "tune": "", "phss_note": "", "year": 1902, "month": "September", "volume": 14, "pages": "231", "stanzas": 3, "first_line": "GOD’S Word has said That he is dead,", "filename": "1902-09-pleasure-and-treasure.html"}, {"id": "1902-09-troublous-times", "title": "Troublous Times", "author": "J. M. N.", "tune": "", "phss_note": "", "year": 1902, "month": "September", "volume": 14, "pages": "232", "stanzas": 7, "first_line": "WITH grief we come before Thy throne,", "filename": "1902-09-troublous-times.html"}, {"id": "1903-04-glory-to-god-in-the-highest", "title": "Glory to God in the Highest", "author": "W. E.", "tune": "Ninety and Nine", "phss_note": "", "year": 1903, "month": "April", "volume": 15, "pages": "80", "stanzas": 4, "first_line": "FROM the Angel host to Shepherds came,", "filename": "1903-04-glory-to-god-in-the-highest.html"}, {"id": "1903-11-casting-all-your-care-upon-him", "title": "Casting All Your Care Upon Him, For He Careth for You", "author": "Unknown", "tune": "", "phss_note": "", "year": 1903, "month": "November", "volume": 15, "pages": "264–265", "stanzas": 8, "first_line": "WHATE’ER. thy cares, O anxious one,", "filename": "1903-11-casting-all-your-care-upon-him.html"}, {"id": "1904-08-he-careth-for-you", "title": "He Careth for You", "author": "R. S.", "tune": "", "phss_note": "", "year": 1904, "month": "August", "volume": 16, "pages": "183", "stanzas": 6, "first_line": "HE careth for you—Oh the bliss,", "filename": "1904-08-he-careth-for-you.html"}, {"id": "1917-01-a-hymn-god-is-faithful", "title": "A Hymn (God is faithful, who forgave us)", "author": "C. B.", "tune": "", "phss_note": "", "year": 1917, "month": "Front Matter", "volume": 24, "pages": "Front Matter (PDF p. 3)", "stanzas": 10, "first_line": "GOD is faithful, who forgave us", "filename": "1917-01-a-hymn-god-is-faithful.html"}, {"id": "1917-12-a-hymn-for-saturday-night-prayer-meeting", "title": "A Hymn for Saturday Night Prayer Meeting", "author": "Unknown", "tune": "", "phss_note": "PHSS Hymn 474", "year": 1917, "month": "December", "volume": 24, "pages": "248", "stanzas": 3, "first_line": "ANOTHER week is well-nigh gone;", "filename": "1917-12-a-hymn-for-saturday-night-prayer-meeting.html"}, {"id": "1922-10-joy-after-sorrow", "title": "Joy After Sorrow", "author": "S. Easton", "tune": "", "phss_note": "", "year": 1922, "month": "October", "volume": 29, "pages": "179", "stanzas": 6, "first_line": "As pants the hart for water brooks,", "filename": "1922-10-joy-after-sorrow.html"}, {"id": "1928-04-i-travel-through-a-desert-wide", "title": "I Travel Through a Desert Wide", "author": "John Newton (1779)", "tune": "", "phss_note": "", "year": 1928, "month": "April", "volume": 35, "pages": "64", "stanzas": 3, "first_line": "I TRAVEL through a desert wide", "filename": "1928-04-i-travel-through-a-desert-wide.html"}, {"id": "1929-07-brought-safely-by-his-hand-thus-far", "title": "Brought Safely by His Hand Thus Far", "author": "John Newton (1779)", "tune": "", "phss_note": "", "year": 1929, "month": "July", "volume": 36, "pages": "112", "stanzas": 1, "first_line": "Brought safely by His hand thus far,", "filename": "1929-07-brought-safely-by-his-hand-thus-far.html"}, {"id": "1929-12-rest-in-the-lord", "title": "Rest in the Lord (Ps. 37:7)", "author": "Unknown", "tune": "", "phss_note": "", "year": 1929, "month": "December", "volume": 36, "pages": "189", "stanzas": 6, "first_line": "Amidst life’s storms and cares and woes,", "filename": "1929-12-rest-in-the-lord.html"}, {"id": "1930-09-oh-may-that-mind-in-us-be-found", "title": "Oh, May That Mind in Us Be Found", "author": "Unknown", "tune": "", "phss_note": "", "year": 1930, "month": "September", "volume": 37, "pages": "144", "stanzas": 1, "first_line": "Oh, may that mind in us be found", "filename": "1930-09-oh-may-that-mind-in-us-be-found.html"}, {"id": "1930-11-the-saints-should-never-be-dismayd", "title": "The Saints Should Never Be Dismay'd", "author": "William Cowper", "tune": "", "phss_note": "", "year": 1930, "month": "November", "volume": 37, "pages": "176", "stanzas": 6, "first_line": "The saints should never be dismay'd,", "filename": "1930-11-the-saints-should-never-be-dismayd.html"}, {"id": "1930-12-lord-thy-word-abideth", "title": "Lord, Thy Word Abideth", "author": "H. W. Baker", "tune": "", "phss_note": "", "year": 1930, "month": "December", "volume": 37, "pages": "192", "stanzas": 6, "first_line": "Lord, Thy Word abideth,", "filename": "1930-12-lord-thy-word-abideth.html"}, {"id": "1931-01-awake-my-soul-stretch-every-nerve", "title": "Awake, My Soul, Stretch Every Nerve", "author": "Philip Doddridge", "tune": "", "phss_note": "", "year": 1931, "month": "January", "volume": 38, "pages": "20", "stanzas": 1, "first_line": "Awake, my soul, stretch every nerve,", "filename": "1931-01-awake-my-soul-stretch-every-nerve.html"}, {"id": "1941-11-christ-and-him-crucified", "title": "Christ and Him Crucified (1 Cor. 2:2)", "author": "J. Belton", "tune": "", "phss_note": "", "year": 1941, "month": "November", "volume": 48, "pages": "198", "stanzas": 8, "first_line": "\"Christ and Him crucified,\"—never a theme,", "filename": "1941-11-christ-and-him-crucified.html"}, {"id": "1949-06-he-is-able", "title": "He Is Able", "author": "A. G. Jarvis", "tune": "", "phss_note": "", "year": 1949, "month": "June", "volume": 56, "pages": "82", "stanzas": 8, "first_line": "\"Able to save,\" by virtue of His cross,", "filename": "1949-06-he-is-able.html"}, {"id": "1950-02-joy-unspeakable", "title": "Joy Unspeakable", "author": "John M'Culloch", "tune": "", "phss_note": "", "year": 1950, "month": "February", "volume": 57, "pages": "32", "stanzas": 6, "first_line": "O Land of love, beyond the skies—", "filename": "1950-02-joy-unspeakable.html"}, {"id": "1969-04-for-heavenly-things", "title": "For Heavenly Things", "author": "M. M. B.", "tune": "", "phss_note": "", "year": 1969, "month": "April", "volume": 76, "pages": "49", "stanzas": 10, "first_line": "To the unfading things of heaven", "filename": "1969-04-for-heavenly-things.html"}, {"id": "1969-04-aspirations", "title": "Aspirations", "author": "F. R. Havergal (1858)", "tune": "", "phss_note": "", "year": 1969, "month": "April", "volume": 76, "pages": "64", "stanzas": 7, "first_line": "Oh to be nearer Thee, my Saviour,", "filename": "1969-04-aspirations.html"}, {"id": "1969-05-not-your-own", "title": "Not Your Own", "author": "F. R. Havergal", "tune": "", "phss_note": "", "year": 1969, "month": "May", "volume": 76, "pages": "65", "stanzas": 5, "first_line": "'Not your own!' but His you are.", "filename": "1969-05-not-your-own.html"}, {"id": "1969-09-our-lord-is-now-rejected", "title": "Our Lord Is Now Rejected", "author": "Unknown", "tune": "", "phss_note": "", "year": 1969, "month": "September", "volume": 76, "pages": "144", "stanzas": 1, "first_line": "\"Our Lord is now rejected,", "filename": "1969-09-our-lord-is-now-rejected.html"}, {"id": "1988-06-close-of-day", "title": "Close of Day", "author": "Ellen J. Bairnson", "tune": "", "phss_note": "", "year": 1988, "month": "June", "volume": 95, "pages": "96", "stanzas": 4, "first_line": "Hungry multitudes are with us,", "filename": "1988-06-close-of-day.html"}, {"id": "1988-11-praising", "title": "Praising (Praise the Lord, I love my Saviour)", "author": "Ellen J. Bairnson", "tune": "", "phss_note": "", "year": 1988, "month": "November", "volume": 95, "pages": "176", "stanzas": 4, "first_line": "Praise the Lord, I love my Saviour,", "filename": "1988-11-praising.html"}];
+      const qEl = document.getElementById("q");
+      const yearEl = document.getElementById("year-filter");
+      const resetEl = document.getElementById("reset-btn");
+      const countEl = document.getElementById("results-count");
+      const listEl = document.getElementById("hymn-list");
+
+      function esc(s) {
+        return String(s || "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"})[c]);
+      }
+
+      function render() {
+        const q = qEl.value.trim().toLowerCase();
+        const yr = yearEl.value;
+        const filtered = DATA.filter(item => {
+          if (yr && String(item.year) !== yr) return false;
+          if (!q) return true;
+          const hay = [item.title, item.first_line, item.tune, item.author, item.phss_note, item.year, item.month].join(" ").toLowerCase();
+          return hay.includes(q);
+        });
+        countEl.textContent = `Showing ${filtered.length} of ${DATA.length} standalone hymns`;
+        listEl.innerHTML = filtered.map(item => {
+          const bits = [`Author: ${esc(item.author)}`];
+          if (item.tune) bits.push(`Tune: ${esc(item.tune)}`);
+          if (item.phss_note) bits.push(`<strong>${esc(item.phss_note)}</strong>`);
+          bits.push(`${esc(item.month)} ${item.year} (Vol. ${item.volume}, pp. ${esc(item.pages)})`);
+          return `<li class="article-item">
+            <a class="article-title" href="hymns/${esc(item.filename)}">${esc(item.title)}</a>
+            <div class="article-meta">${bits.join(" &middot; ")}</div>
+            <div class="article-excerpt"><em>“${esc(item.first_line)}”</em> (${item.stanzas} stanzas)</div>
+          </li>`;
+        }).join("");
+      }
+
+      qEl.addEventListener("input", render);
+      yearEl.addEventListener("change", render);
+      resetEl.addEventListener("click", () => { qEl.value = ""; yearEl.value = ""; render(); });
+      render();
+    })();
+  </script>
+</body>
+</html>

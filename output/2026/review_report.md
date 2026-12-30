@@ -1,0 +1,58 @@
+# Review Report: Needed Truth Volume 133 (2026)
+- **Source:** Pre-extracted HTML & `index.json`
+- **Detected Articles:** 52
+
+## Articles
+
+- **God and Silence: The Cry that Echoes** (`2026-01-god-and-silence-the-cry-that-echoes.html`) — Author: `Seddon, Andy` | Group: `God and Silence` | Month: 1 | Pages: Issue 1
+- **The Beauty of the Lord: Absolute Beauty** (`2026-01-the-beauty-of-the-lord-absolute-beauty.html`) — Author: `Webster, David` | Group: `The Beauty of the Lord` | Month: 1 | Pages: Issue 1
+- **Jesus Christ, the Father's Son: Why Does God Have a Son?** (`2026-01-jesus-christ-the-fathers-son-why-does-god-have-a-son.html`) — Author: `Jones, Martin` | Group: `Jesus Christ, the Father's Son` | Month: 1 | Pages: Issue 1
+- **Bible Time: Chronos and Kairos – Two Kinds of Time** (`2026-01-bible-time-chronos-and-kairos-two-kinds-of-time.html`) — Author: `Allen, Phil` | Group: `Bible Time` | Month: 1 | Pages: Issue 1
+- **Moral Issues: What the Bible teaches on: Abortion** (`2026-01-moral-issues-what-the-bible-teaches-on-abortion.html`) — Author: `Johnston, Brian` | Group: `Moral Issues` | Month: 1 | Pages: Issue 1
+- **God in Public: Faith That Isn't Private** (`2026-01-god-in-public-faith-that-isnt-private.html`) — Author: `McCabe, Stephen` | Group: `God in Public` | Month: 1 | Pages: Issue 1
+- **Counterfeit Gospel: The Good Works Gospel** (`2026-01-counterfeit-gospel-the-good-works-gospel.html`) — Author: `Jones, Tony` | Group: `Counterfeit Gospel` | Month: 1 | Pages: Issue 1
+- **Wild Theology: The Wilderness** (`2026-01-wild-theology-the-wilderness.html`) — Author: `Johnson, Jo` | Group: `Wild Theology` | Month: 1 | Pages: Issue 1
+- **The Breaking of Bread: A Commandment** (`2026-01-the-breaking-of-bread-a-commandment.html`) — Author: `Stanley, Jon` | Group: `The Breaking of Bread` | Month: 1 | Pages: Issue 1
+- **God Speaks: In Creation** (`2026-01-god-speaks-in-creation.html`) — Author: `Seddon, Ian` | Group: `God Speaks` | Month: 1 | Pages: Issue 1
+- **Knowing the Holy Spirit: His Person & Deity** (`2026-01-knowing-the-holy-spirit-his-person-deity.html`) — Author: `Hydon, Geoff` | Group: `Knowing the Holy Spirit` | Month: 1 | Pages: Issue 1
+- **The Incommunicable Attributes of God: Omnipresence – Present Everywhere** (`2026-01-the-incommunicable-attributes-of-god-omnipresence-present-everywhere.html`) — Author: `Jones, Sam` | Group: `The Incommunicable Attributes of God` | Month: 1 | Pages: Issue 1
+- **Global Issues: When Faith is Wrapped in a Flag A BIBLICAL RESPONSE TO CHRISTIAN NATIONALISM** (`2026-01-global-issues-when-faith-is-wrapped-in-a-flag-a-biblical-response-to-christian-n.html`) — Author: `Jones, Martin` | Group: `Global Issues` | Month: 1 | Pages: Issue 1
+- **God and Silence: When God Says No** (`2026-04-god-and-silence-when-god-says-no.html`) — Author: `McCabe, Stephen` | Group: `God and Silence` | Month: 4 | Pages: Issue 2
+- **The Beauty of the Lord: Rejected Beauty** (`2026-04-the-beauty-of-the-lord-rejected-beauty.html`) — Author: `Brennan, Phil` | Group: `The Beauty of the Lord` | Month: 4 | Pages: Issue 2
+- **Jesus Christ, the Father's Son: When did God have a Son?** (`2026-04-jesus-christ-the-fathers-son-when-did-god-have-a-son.html`) — Author: `Jones, Martin` | Group: `Jesus Christ, the Father's Son` | Month: 4 | Pages: Issue 2
+- **Bible Time: Waiting & Delay - Slow Time** (`2026-04-bible-time-waiting-delay-slow-time.html`) — Author: `Tugwell, Andy` | Group: `Bible Time` | Month: 4 | Pages: Issue 2
+- **Moral Issues: What the Bible teaches on: Euthanasia** (`2026-04-moral-issues-what-the-bible-teaches-on-euthanasia.html`) — Author: `Webster, David` | Group: `Moral Issues` | Month: 4 | Pages: Issue 2
+- **God in Public: Faith and Power - Speaking Truth to Systems** (`2026-04-god-in-public-faith-and-power-speaking-truth-to-systems.html`) — Author: `Jones, Ben` | Group: `God in Public` | Month: 4 | Pages: Issue 2
+- **Counterfeit Gospel: The ‘Sincerity' Gospel** (`2026-04-counterfeit-gospel-the-sincerity-gospel.html`) — Author: `Jones, Craig` | Group: `Counterfeit Gospel` | Month: 4 | Pages: Issue 2
+- **Wild Theology: The Cave** (`2026-04-wild-theology-the-cave.html`) — Author: `Tugwell, Brian` | Group: `Wild Theology` | Month: 4 | Pages: Issue 2
+- **The Breaking of Bread: A Collective Activity** (`2026-04-the-breaking-of-bread-a-collective-activity.html`) — Author: `Schleyer, Graham` | Group: `The Breaking of Bread` | Month: 4 | Pages: Issue 2
+- **God Speaks: In Conscience** (`2026-04-god-speaks-in-conscience.html`) — Author: `Woods, Lindsay` | Group: `God Speaks` | Month: 4 | Pages: Issue 2
+- **Knowing the Holy Spirit: Like a Dove** (`2026-04-knowing-the-holy-spirit-like-a-dove.html`) — Author: `Peers, Steve` | Group: `Knowing the Holy Spirit` | Month: 4 | Pages: Issue 2
+- **The Incommunicable Attributes of God: Omniscience – All-Knowing** (`2026-04-the-incommunicable-attributes-of-god-omniscience-all-knowing.html`) — Author: `Seddon, Steve` | Group: `The Incommunicable Attributes of God` | Month: 4 | Pages: Issue 2
+- **Global Issues: Apoplectic or Apathetic? Avoiding Two Temptations in a World of Manufactured Outrage** (`2026-04-global-issues-apoplectic-or-apathetic-avoiding-two-temptations-in-a-world-of-man.html`) — Author: `Jones, Martin` | Group: `Global Issues` | Month: 4 | Pages: Issue 2
+- **God and Silence: God Waits with Us** (`2026-07-god-and-silence-god-waits-with-us.html`) — Author: `Hutchinson, Richard` | Group: `God and Silence` | Month: 7 | Pages: Issue 3
+- **The Beauty of the Lord: Conferred Beauty** (`2026-07-the-beauty-of-the-lord-conferred-beauty.html`) — Author: `Woods, David` | Group: `The Beauty of the Lord` | Month: 7 | Pages: Issue 3
+- **Jesus Christ, the Father's Son: What does God have in a Son? (The answer is: Everything)** (`2026-07-jesus-christ-the-fathers-son-what-does-god-have-in-a-son-the-answer-is-everythin.html`) — Author: `Jones, Martin` | Group: `Jesus Christ, the Father's Son` | Month: 7 | Pages: Issue 3
+- **Bible Time: Living in the Now and Not Yet** (`2026-07-bible-time-living-in-the-now-and-not-yet.html`) — Author: `Lithgow, Ian` | Group: `Bible Time` | Month: 7 | Pages: Issue 3
+- **Moral Issues: What the Bible teaches on: MARRIAGE** (`2026-07-moral-issues-what-the-bible-teaches-on-marriage.html`) — Author: `Ntido, Fred` | Group: `Moral Issues` | Month: 7 | Pages: Issue 3
+- **God in Public: Faith and Work** (`2026-07-god-in-public-faith-and-work.html`) — Author: `Andrews, Gareth` | Group: `God in Public` | Month: 7 | Pages: Issue 3
+- **Counterfeit Gospel: The Prosperity Gospel** (`2026-07-counterfeit-gospel-the-prosperity-gospel.html`) — Author: `Strachan, Ben` | Group: `Counterfeit Gospel` | Month: 7 | Pages: Issue 3
+- **Wild Theology: The Sea** (`2026-07-wild-theology-the-sea.html`) — Author: `Shaw, Trevor` | Group: `Wild Theology` | Month: 7 | Pages: Issue 3
+- **The Breaking of Bread: Our Condition** (`2026-07-the-breaking-of-bread-our-condition.html`) — Author: `McCarty, Alister` | Group: `The Breaking of Bread` | Month: 7 | Pages: Issue 3
+- **God Speaks: In His Word** (`2026-07-god-speaks-in-his-word.html`) — Author: `Williamson, Jake` | Group: `God Speaks` | Month: 7 | Pages: Issue 3
+- **Knowing the Holy Spirit: Like Water and Oil** (`2026-07-knowing-the-holy-spirit-like-water-and-oil.html`) — Author: `Hickling, Giles` | Group: `Knowing the Holy Spirit` | Month: 7 | Pages: Issue 3
+- **The Incommunicable Attributes of God: Omnipotent – All Powerful** (`2026-07-the-incommunicable-attributes-of-god-omnipotent-all-powerful.html`) — Author: `Johnston, Michael` | Group: `The Incommunicable Attributes of God` | Month: 7 | Pages: Issue 3
+- **Global Issues: Counsel Or Quagmire?** (`2026-07-global-issues-counsel-or-quagmire.html`) — Author: `Jones, Martin` | Group: `Global Issues` | Month: 7 | Pages: Issue 3
+- **God and Silence: The Prayer of Surrender** (`2026-10-god-and-silence-the-prayer-of-surrender.html`) — Author: `Archibald, Bruce` | Group: `God and Silence` | Month: 10 | Pages: Issue 4
+- **The Beauty of the Lord: Experienced Beauty** (`2026-10-the-beauty-of-the-lord-experienced-beauty.html`) — Author: `McIlree, Andy` | Group: `The Beauty of the Lord` | Month: 10 | Pages: Issue 4
+- **Jesus Christ, the Father's Son: WHAT DOES GOD GIVE US IN HIS SON? (The Answer is ... Enough)** (`2026-10-jesus-christ-the-fathers-son-what-does-god-give-us-in-his-son-the-answer-is-enou.html`) — Author: `Jones, Martin` | Group: `Jesus Christ, the Father's Son` | Month: 10 | Pages: Issue 4
+- **Bible Time: Redeeming the Time** (`2026-10-bible-time-redeeming-the-time.html`) — Author: `Williamson, Ira` | Group: `Bible Time` | Month: 10 | Pages: Issue 4
+- **Moral Issues: What the Bible Teaches On: Gender** (`2026-10-moral-issues-what-the-bible-teaches-on-gender.html`) — Author: `Woods, David` | Group: `Moral Issues` | Month: 10 | Pages: Issue 4
+- **God in Public: Faith and Reputation: When It Costs You** (`2026-10-god-in-public-faith-and-reputation-when-it-costs-you.html`) — Author: `Dickson, Roy` | Group: `God in Public` | Month: 10 | Pages: Issue 4
+- **Counterfeit Gospel: The ‘social' gospel** (`2026-10-counterfeit-gospel-the-social-gospel.html`) — Author: `Smith, Karl` | Group: `Counterfeit Gospel` | Month: 10 | Pages: Issue 4
+- **Wild Theology: The Mountain** (`2026-10-wild-theology-the-mountain.html`) — Author: `Palmer, Thomas` | Group: `Wild Theology` | Month: 10 | Pages: Issue 4
+- **The Breaking of Bread: Our Contribution** (`2026-10-the-breaking-of-bread-our-contribution.html`) — Author: `Hydon, Geoff` | Group: `The Breaking of Bread` | Month: 10 | Pages: Issue 4
+- **God Speaks: In Christ** (`2026-10-god-speaks-in-christ.html`) — Author: `Dorricott, Andrew` | Group: `God Speaks` | Month: 10 | Pages: Issue 4
+- **Knowing the Holy Spirit: Like Wind and Fire** (`2026-10-knowing-the-holy-spirit-like-wind-and-fire.html`) — Author: `Osborne, Ross` | Group: `Knowing the Holy Spirit` | Month: 10 | Pages: Issue 4
+- **The Incommunicable Attributes of God: Immutability - Unchanging** (`2026-10-the-incommunicable-attributes-of-god-immutability-unchanging.html`) — Author: `Needham, James` | Group: `The Incommunicable Attributes of God` | Month: 10 | Pages: Issue 4
+- **Global Issues: “Have you not read” THE EXTINCTION OF ERUDITION** (`2026-10-global-issues-have-you-not-read-the-extinction-of-erudition.html`) — Author: `Jones, Martin` | Group: `Global Issues` | Month: 10 | Pages: Issue 4

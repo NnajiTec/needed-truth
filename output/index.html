@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Needed Truth Archive — Home</title>
+  <style>
+    :root {
+      --bg: #fdfcf9;
+      --card: #ffffff;
+      --ink: #222222;
+      --muted: #5a6570;
+      --accent: #1f3a52;
+      --accent-soft: #e9eff5;
+      --border: #d8d2c5;
+      --highlight: #fff3cd;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.65;
+      color: var(--ink);
+      background: var(--bg);
+      margin: 0;
+      padding: 0;
+    }
+    .page-wrap {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 3rem;
+    }
+    nav.site-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.25rem;
+      align-items: center;
+      padding: 0.85rem 0;
+      margin-bottom: 1.25rem;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.95rem;
+    }
+    nav.site-nav a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    nav.site-nav a:hover,
+    nav.site-nav a.active {
+      text-decoration: underline;
+    }
+    header.page-header {
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 1rem;
+      margin-bottom: 1.5rem;
+    }
+    h1 {
+      color: var(--accent);
+      font-size: 2rem;
+      margin: 0 0 0.35rem 0;
+      line-height: 1.2;
+    }
+    h2 {
+      color: var(--accent);
+      font-size: 1.35rem;
+      margin: 0;
+    }
+    .subtitle {
+      color: var(--muted);
+      margin: 0;
+      font-size: 0.98rem;
+    }
+    .search-bar {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 1rem;
+      margin-bottom: 1.5rem;
+    }
+    .search-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      align-items: center;
+    }
+    .search-row input[type="search"] {
+      flex: 1 1 280px;
+      font-family: inherit;
+      font-size: 1rem;
+      padding: 0.55rem 0.75rem;
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      color: var(--ink);
+      background: #fff;
+    }
+    .search-row button {
+      font-family: inherit;
+      font-size: 0.95rem;
+      padding: 0.55rem 1rem;
+      border: 1px solid var(--accent);
+      border-radius: 4px;
+      background: var(--accent);
+      color: #fff;
+      cursor: pointer;
+    }
+    .search-row button.secondary {
+      background: var(--bg);
+      color: var(--accent);
+    }
+    .search-status {
+      margin: 0.65rem 0 0;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .search-status strong {
+      color: var(--accent);
+    }
+    .year-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-bottom: 1.5rem;
+    }
+    .year-pills a {
+      display: inline-block;
+      padding: 0.25rem 0.65rem;
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      background: var(--card);
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 0.88rem;
+    }
+    .year-pills a:hover {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+    }
+    section.year-section {
+      margin-bottom: 2rem;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      overflow: hidden;
+    }
+    .year-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.5rem;
+      padding: 0.85rem 1.15rem;
+      background: var(--accent-soft);
+      border-bottom: 1px solid var(--border);
+    }
+    .year-meta {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    table.article-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.95rem;
+    }
+    table.article-table th,
+    table.article-table td {
+      padding: 0.6rem 0.9rem;
+      border-bottom: 1px solid #ece7dc;
+      text-align: left;
+      vertical-align: top;
+    }
+    table.article-table th {
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      background: #faf8f4;
+    }
+    table.article-table tr:last-child td {
+      border-bottom: none;
+    }
+    table.article-table a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    table.article-table a:hover {
+      text-decoration: underline;
+    }
+    .muted {
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1rem;
+      margin-top: 1.5rem;
+    }
+    .nav-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 1.25rem;
+    }
+    .nav-card h2 {
+      font-size: 1.2rem;
+      margin-bottom: 0.4rem;
+    }
+    .nav-card p {
+      margin: 0 0 0.8rem;
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+    .nav-card a.btn {
+      display: inline-block;
+      padding: 0.45rem 0.9rem;
+      border-radius: 4px;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+    .nav-card a.btn:hover {
+      opacity: 0.92;
+    }
+    .hidden { display: none !important; }
+    footer.page-footer {
+      border-top: 1px solid var(--border);
+      margin-top: 2.5rem;
+      padding-top: 1rem;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+    </style>
+</head>
+<body>
+  <div class="page-wrap">
+    <nav class="site-nav" aria-label="Archive navigation">
+      <a href="index.html" class="active">Archive Home</a>
+      <a href="nt_by_year.html">NT by Year</a>
+      <a href="hymns.html">Hymns</a>
+      <a href="study.html">Study Q&amp;A</a>
+      <a href="scripture_audit.html">Scripture Audit</a>
+    </nav>
+
+    <header class="page-header">
+      <h1>Needed Truth Archive</h1>
+      <p class="subtitle">Offline-first historical archive (1888–2026) &middot; 6990 articles &middot; 23918 canonical Scripture keys</p>
+    </header>
+
+    <div class="card-grid">
+      <div class="nav-card">
+        <h2>NT by Year</h2>
+        <p>Browse every <em>Needed Truth</em> volume chronologically by year with issue, title, author, volume, page range, and canonical Bible reference search.</p>
+        <a class="btn" href="nt_by_year.html">Open NT by Year</a>
+      </div>
+      <div class="nav-card">
+        <h2>Hymns (PHSS &amp; NT)</h2>
+        <p>Browse the 34 standalone hymns printed in <em>Needed Truth</em> (including PHSS Hymn 474), with tune, author, and verse formatting.</p>
+        <a class="btn" href="hymns.html">Open Hymns (34)</a>
+      </div>
+      <div class="nav-card">
+        <h2>Study &amp; Doctrine Q&amp;A</h2>
+        <p>Ask doctrinal or practical questions across all 6,990 articles and get cited answers with Scripture references.</p>
+        <a class="btn" href="study.html">Open Study Q&amp;A</a>
+      </div>
+      <div class="nav-card">
+        <h2>Scripture Index Data</h2>
+        <p>Canonical machine-readable indexes covering all 66 Bible books across early and late volumes (108,966 citations).</p>
+        <a class="btn" href="scripture_audit.html">View Scripture Index</a>
+      </div>
+    </div>
+
+    <footer class="page-footer">
+      <p>Offline archive navigation &middot; Needed Truth (1888–2026).</p>
+    </footer>
+  </div>
+</body>
+</html>
