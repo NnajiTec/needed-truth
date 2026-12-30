@@ -324,26 +324,66 @@
         presetsEl.appendChild(btn);
       });
 
-      async function ask(q) {
-        if (!q.trim()) return;
+      const STORAGE_KEY = "nt_study_last_query";
+      const SCROLL_KEY = "nt_study_scroll_y";
+
+      function saveQuery(q) {
+        try { sessionStorage.setItem(STORAGE_KEY, q); } catch (_) {}
+        try {
+          const url = new URL(window.location.href);
+          url.searchParams.set("q", q);
+          window.history.replaceState(null, "", url.toString());
+        } catch (_) {}
+      }
+
+      function getInitialQuery() {
+        try {
+          const p = new URLSearchParams(window.location.search).get("q");
+          if (p && p.trim()) return p.trim();
+        } catch (_) {}
+        try {
+          const saved = sessionStorage.getItem(STORAGE_KEY);
+          if (saved && saved.trim()) return saved.trim();
+        } catch (_) {}
+        return PRESETS[0].q;
+      }
+
+      async function ask(q, restoreScroll) {
+        const clean = q.trim();
+        if (!clean) return;
+        saveQuery(clean);
         statusEl.textContent = "Searching 6,990 Needed Truth articles...";
         summaryEl.innerHTML = "";
         resultsEl.innerHTML = "";
         const apiAvailable = await detectMode();
         if (apiAvailable) {
-          await askApi(q);
+          await askApi(clean);
         } else {
-          await askStatic(q);
+          await askStatic(clean);
+        }
+        if (restoreScroll) {
+          try {
+            const y = parseInt(sessionStorage.getItem(SCROLL_KEY) || "0", 10);
+            if (y > 0) setTimeout(() => window.scrollTo(0, y), 0);
+          } catch (_) {}
         }
       }
 
-      form.addEventListener("submit", e => {
-        e.preventDefault();
-        ask(input.value);
+      resultsEl.addEventListener("click", e => {
+        if (e.target.closest("a")) {
+          try { sessionStorage.setItem(SCROLL_KEY, String(window.scrollY)); } catch (_) {}
+        }
       });
 
-      input.value = PRESETS[0].q;
-      ask(PRESETS[0].q);
+      form.addEventListener("submit", e => {
+        e.preventDefault();
+        try { sessionStorage.removeItem(SCROLL_KEY); } catch (_) {}
+        ask(input.value, false);
+      });
+
+      const initialQ = getInitialQuery();
+      input.value = initialQ;
+      ask(initialQ, true);
     })();
   </script>
 </body>

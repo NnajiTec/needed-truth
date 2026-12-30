@@ -1801,6 +1801,7 @@ def render_html(art: Article, series_links: Optional[list[tuple[str, str, bool]]
 <body>
   <article>
     <nav class="article-nav" aria-label="Article navigation">
+      <a href="../study.html">&larr; Back to Study Q&amp;A</a>
       <a href="../nt_by_year.html">&larr; Back to NT Articles</a>
       <a href="../index.html">Archive Home</a>
     </nav>
@@ -1811,7 +1812,7 @@ def render_html(art: Article, series_links: Optional[list[tuple[str, str, bool]]
 {body_html}{series_nav_html}
     <footer>
       <p>Source: {html.escape(source_meta)}.</p>
-      <p class="article-nav" style="margin: 0.6rem 0 0;"><a href="../nt_by_year.html">&larr; Back to NT Articles</a> <a href="../index.html">Archive Home</a></p>
+      <p class="article-nav" style="margin: 0.6rem 0 0;"><a href="../study.html">&larr; Back to Study Q&amp;A</a> <a href="../nt_by_year.html">&larr; Back to NT Articles</a> <a href="../index.html">Archive Home</a></p>
     </footer>
   </article>
   <script>
