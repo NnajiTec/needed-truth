@@ -1,9 +1,24 @@
 {
   "_comment": "Add manual metadata overrides keyed by article id (e.g. '1932-04-extracts') or filename (e.g. '1932-04-extracts.html'). Supported fields: author, group, title. These will never be overwritten when re-running extract_archive.py.",
   "2017-07-bible-wide-prophecies-part-3": {
-    "author": "Ntido, Fred"
+    "author": "Ntido, Frederick"
   },
   "2020-04-warfare-on-many-fronts": {
-    "author": "Ntido, Fred"
+    "author": "Ntido, Frederick"
+  },
+  "2018-01-judah-and-tamar": {
+    "author": "Ntido, Frederick"
+  },
+  "2024-04-kenya-mission-trip-part-1": {
+    "author": "Ntido, Frederick"
+  },
+  "2024-07-kenya-mission-trip-part-2": {
+    "author": "Ntido, Frederick"
+  },
+  "2025-07-understanding-the-will-of-god-his-preferential-will": {
+    "author": "Ntido, Frederick"
+  },
+  "2026-07-moral-issues-what-the-bible-teaches-on-marriage": {
+    "author": "Ntido, Frederick"
   }
 }
