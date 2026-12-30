@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Needed Truth — Study &amp; Doctrine Q&amp;A</title>
+  <style>
+    :root {
+      --bg: #f6f4ef;
+      --card: #ffffff;
+      --ink: #1e242b;
+      --muted: #5a6570;
+      --navy: #1f3a52;
+      --accent: #b85d19;
+      --border: #dfd9cc;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      background: var(--bg);
+      color: var(--ink);
+      margin: 0;
+      padding: 1.1rem 1.25rem 2rem;
+      line-height: 1.65;
+    }
+    .wrap { max-width: 980px; margin: 0 auto; }
+    nav.top {
+      display: flex; flex-wrap: wrap; gap: 1rem; align-items: center;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.9rem; margin-bottom: 1rem; padding-bottom: 0.7rem;
+      border-bottom: 1px solid var(--border);
+    }
+    nav.top a { color: var(--navy); text-decoration: none; font-weight: 600; }
+    nav.top a:hover { text-decoration: underline; }
+    .hdr-row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 0.75rem; margin-bottom: 0.9rem; }
+    h1 { color: var(--navy); margin: 0 0 0.2rem; font-size: 1.7rem; }
+    .sub { color: var(--muted); margin: 0; font-size: 0.95rem; }
+    .search-box {
+      background: var(--card); border: 1px solid var(--border); border-radius: 8px;
+      padding: 0.95rem; box-shadow: 0 1px 3px rgba(0,0,0,0.04); margin-bottom: 1rem;
+    }
+    .search-row { display: flex; gap: 0.6rem; flex-wrap: wrap; }
+    .search-row input {
+      flex: 1; min-width: 240px; padding: 0.65rem 0.9rem; font-size: 1rem;
+      border: 1px solid #c9c1b2; border-radius: 6px; font-family: inherit;
+    }
+    .search-row button {
+      background: var(--navy); color: #fff; border: 0; border-radius: 6px;
+      padding: 0.65rem 1.2rem; font-size: 0.95rem; cursor: pointer;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-weight: 600;
+    }
+    .search-row button:hover { background: #162a3d; }
+    .presets { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.7rem; }
+    .preset-btn {
+      background: #efeae0; color: var(--navy); border: 1px solid var(--border);
+      border-radius: 999px; padding: 0.26rem 0.7rem; font-size: 0.8rem; cursor: pointer;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    .preset-btn:hover { background: #e3dccd; }
+    .mode-note {
+      background: #fffdf8; border: 1px solid var(--border); border-left: 4px solid var(--accent);
+      border-radius: 6px; padding: 0.65rem 0.95rem; margin-bottom: 0.9rem;
+      font-size: 0.86rem; color: var(--muted);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    .summary-card {
+      background: #fffdf8; border: 1px solid var(--border); border-left: 4px solid var(--accent);
+      border-radius: 6px; padding: 0.95rem 1.1rem; margin-bottom: 1rem;
+    }
+    .summary-card h2 { margin: 0 0 0.5rem; color: var(--navy); font-size: 1.12rem; }
+    .chips { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: 0.45rem; }
+    .chip {
+      background: #eef3f7; color: var(--navy); padding: 0.12rem 0.5rem;
+      border-radius: 4px; font-size: 0.8rem;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    .result-card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 6px;
+      padding: 0.9rem 1.05rem; margin-bottom: 0.8rem;
+    }
+    .result-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 0.5rem; }
+    .result-title {
+      font-size: 1.06rem; font-weight: 700; color: var(--navy); text-decoration: none;
+    }
+    .result-title:hover { text-decoration: underline; }
+    .result-meta {
+      color: var(--muted); font-size: 0.84rem; margin: 0.2rem 0 0.45rem;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    .excerpt { margin: 0; font-size: 0.94rem; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="top">
+      <a href="index.html">Archive Home</a>
+      <a href="nt_by_year.html">NT by Year</a>
+      <a href="hymns.html">Hymns</a>
+      <a href="study.html" style="color:#e46134;text-decoration:underline;">Study Q&amp;A</a>
+      <a href="scripture_audit.html">Scripture Audit</a>
+      <span id="mode-badge" style="margin-left:auto;color:#5a6570;"></span>
+    </nav>
+
+    <div class="hdr-row">
+      <div>
+        <h1>Needed Truth — Study &amp; Doctrine Q&amp;A</h1>
+        <p class="sub">Search across all 6,990 articles (1888–2026) by topic, doctrine, title, author, series, or year.</p>
+      </div>
+    </div>
+
+    <section class="search-box">
+      <form id="ask-form" class="search-row">
+        <input id="q-input" type="search" placeholder="e.g. eternal security, the Trinity, divorce, baptism, fellowship..." autofocus>
+        <button type="submit">Search Needed Truth</button>
+      </form>
+      <div id="presets" class="presets"></div>
+    </section>
+
+    <div id="mode-note"></div>
+    <div id="status" style="color:#5a6570;margin-bottom:0.7rem;font-size:0.9rem;"></div>
+    <div id="summary"></div>
+    <div id="results"></div>
+  </div>
+
+  <script>
+    (function() {
+      const PRESETS = [
+        { label: "Eternal Security", q: "What does the Church of God believe about eternal security?" },
+        { label: "The Trinity", q: "What does the Church of God believe about the Trinity?" },
+        { label: "Sex Before Marriage & Purity", q: "What does Needed Truth teach about sex before marriage and moral purity?" },
+        { label: "Divorce & Remarriage", q: "What does the Church of God teach about divorce and remarriage?" },
+        { label: "The Church of God & Fellowship", q: "What is the Church of God and reception to fellowship?" },
+        { label: "Baptism", q: "What is the teaching on baptism of believers?" },
+        { label: "Breaking of Bread", q: "What is the teaching on the breaking of bread and remembrance?" },
+        { label: "The Lord's Coming", q: "What does Needed Truth teach about the Lord's coming and rapture?" }
+      ];
+
+      const STOPWORDS = new Set([
+        "a","about","according","all","am","an","and","any","are","as","at","be","because",
+        "believe","believes","between","but","by","can","church","churches","do","does","for",
+        "from","get","god","have","how","i","in","information","is","it","know","me","more",
+        "needed","of","on","or","our","say","says","series","show","teach","teaches","teaching",
+        "tell","that","the","their","them","there","these","they","this","truth","to","us","want",
+        "what","when","where","which","who","why","will","with","would","you","your"
+      ]);
+
+      const EXPANSIONS = [
+        [/eternal\s+security|internal\s+security/i, ["eternal", "security", "everlasting", "perish", "assurance", "salvation", "perseverance", "kept"]],
+        [/trinity/i, ["trinity", "triune", "godhead", "father", "son", "spirit", "deity", "person"]],
+        [/sex\s+before\s+marriage|premarital|purity/i, ["fornication", "immorality", "purity", "pure", "chastity", "marriage", "moral", "holiness"]],
+        [/divorce|remarriage/i, ["divorce", "divorcement", "remarriage", "marriage", "adultery", "put away"]],
+        [/baptism/i, ["baptism", "baptize", "baptised", "baptized", "immersion"]],
+        [/breaking\s+of\s+bread|lord'?s\s+supper|remembrance/i, ["breaking of bread", "remembrance", "supper", "table", "memorial", "bread", "cup"]],
+        [/fellowship|church\s+of\s+god/i, ["fellowship", "church of god", "house of god", "assembly", "reception", "churches"]],
+        [/lord'?s\s+coming|rapture/i, ["coming", "rapture", "parousia", "advent", "return", "appearing", "kingdom"]]
+      ];
+
+      const form = document.getElementById("ask-form");
+      const input = document.getElementById("q-input");
+      const presetsEl = document.getElementById("presets");
+      const statusEl = document.getElementById("status");
+      const summaryEl = document.getElementById("summary");
+      const resultsEl = document.getElementById("results");
+      const modeBadge = document.getElementById("mode-badge");
+      const modeNote = document.getElementById("mode-note");
+
+      let staticIndex = null;
+      let useApi = null;
+
+      function esc(s) {
+        return String(s || "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"})[c]);
+      }
+
+      function articleHref(item) {
+        const fn = String(item.filename || "").replace(/^\/+/, "");
+        if (fn.includes("/")) return fn;
+        return item.year ? `${item.year}/${fn}` : fn;
+      }
+
+      function extractTerms(q) {
+        const low = q.toLowerCase();
+        const terms = new Set();
+        for (const [re, words] of EXPANSIONS) {
+          if (re.test(low)) words.forEach(w => terms.add(w));
+        }
+        const rawWords = low.match(/[a-z0-9']+/g) || [];
+        for (const w of rawWords) {
+          if (w.length >= 3 && !STOPWORDS.has(w)) terms.add(w);
+        }
+        if (terms.size === 0) {
+          rawWords.filter(w => w.length >= 2).forEach(w => terms.add(w));
+        }
+        return Array.from(terms);
+      }
+
+      async function detectMode() {
+        if (useApi !== null) return useApi;
+        try {
+          const r = await fetch("/api/health", { cache: "no-store" });
+          if (r.ok) {
+            const j = await r.json();
+            if (j && j.ok) {
+              useApi = true;
+              modeBadge.textContent = "Full-Text FTS5 Mode";
+              modeNote.innerHTML = "";
+              return true;
+            }
+          }
+        } catch (_) {}
+        useApi = false;
+        modeBadge.textContent = "Web Index Search";
+        modeNote.innerHTML = `<div class="mode-note">Running in <strong>static web mode</strong> — searching titles, authors, series, and years across all 6,990 articles. Click any article to read the full text. (For deep full-text paragraph search &amp; Scripture citations, run <code>python study_server.py --port 8001</code> locally.)</div>`;
+        return false;
+      }
+
+      async function loadStaticIndex() {
+        if (staticIndex) return staticIndex;
+        statusEl.textContent = "Loading Needed Truth article index (6,990 articles)...";
+        const resp = await fetch("master_index.json");
+        const data = await resp.json();
+        staticIndex = Array.isArray(data) ? data : [];
+        return staticIndex;
+      }
+
+      async function askStatic(q) {
+        const items = await loadStaticIndex();
+        const terms = extractTerms(q);
+        const lowQ = q.toLowerCase().trim();
+        const scored = [];
+
+        for (const item of items) {
+          const title = String(item.title || "");
+          const author = String(item.author || "");
+          const group = String(item.group || "");
+          const year = String(item.year || "");
+          const tLow = title.toLowerCase();
+          const aLow = author.toLowerCase();
+          const gLow = group.toLowerCase();
+          let score = 0;
+
+          if (lowQ.length >= 4 && (tLow.includes(lowQ) || gLow.includes(lowQ))) score += 12;
+          for (const t of terms) {
+            if (tLow.includes(t)) score += (t.includes(" ") ? 6 : 4);
+            if (gLow.includes(t)) score += 3;
+            if (aLow.includes(t)) score += 2;
+            if (year === t) score += 5;
+          }
+          if (score > 0) scored.push({ score, item });
+        }
+
+        scored.sort((a, b) => (b.score - a.score) || ((b.item.year || 0) - (a.item.year || 0)));
+        const top = scored.slice(0, 30).map(x => x.item);
+
+        statusEl.textContent = `Found ${scored.length} matching articles for "${q}" (showing top ${top.length})`;
+        summaryEl.innerHTML = "";
+
+        if (!top.length) {
+          resultsEl.innerHTML = `<div class="result-card"><p class="excerpt">No articles matched those terms in the index. Try shorter keywords like <code>trinity</code>, <code>baptism</code>, <code>fellowship</code>, <code>divorce</code>, or an author's name.</p></div>`;
+          return;
+        }
+
+        resultsEl.innerHTML = top.map(item => `
+          <article class="result-card">
+            <div class="result-head">
+              <a class="result-title" href="${esc(articleHref(item))}">${esc(item.title)}</a>
+            </div>
+            <div class="result-meta">
+              By ${esc(item.author || "Unknown")} &middot; ${esc(item.group || "General")} &middot; ${esc(item.year || "")}${item.pages ? `, pp. ${esc(item.pages)}` : ""}
+            </div>
+          </article>
+        `).join("");
+      }
+
+      async function askApi(q) {
+        const resp = await fetch("/api/ask?q=" + encodeURIComponent(q));
+        const data = await resp.json();
+        if (data.error) {
+          statusEl.textContent = data.error;
+          return;
+        }
+        statusEl.textContent = `Found ${data.matched_articles} top matching articles for "${data.query}"`;
+
+        if (data.key_points && data.key_points.length) {
+          const pts = data.key_points.map(kp =>
+            `<li>“${esc(kp.quote)}” — <a href="${esc(kp.filename)}">${esc(kp.citation)}</a></li>`
+          ).join("");
+          const refs = (data.top_scriptures || []).map(r => `<span class="chip">${esc(r)}</span>`).join("");
+          summaryEl.innerHTML = `
+            <div class="summary-card">
+              <h2>Key Teaching Excerpts from <em>Needed Truth</em></h2>
+              <ul style="margin:0.4rem 0 0.7rem;padding-left:1.2rem;">${pts}</ul>
+              ${refs ? `<div><strong>Frequently Cited Scriptures:</strong><div class="chips">${refs}</div></div>` : ""}
+            </div>
+          `;
+        }
+
+        resultsEl.innerHTML = (data.results || []).map(item => {
+          const refs = (item.scripture_refs || []).slice(0, 6).map(r => `<span class="chip">${esc(r)}</span>`).join("");
+          return `
+            <article class="result-card">
+              <div class="result-head">
+                <a class="result-title" href="${esc(item.filename)}">${esc(item.title)}</a>
+              </div>
+              <div class="result-meta">
+                By ${esc(item.author)} &middot; ${esc(item.group)} &middot; ${item.year}, pp. ${esc(item.pages)}
+                ${item.section ? ` &middot; Section: <em>${esc(item.section)}</em>` : ""}
+              </div>
+              <p class="excerpt">${esc(item.excerpt)}</p>
+              ${refs ? `<div class="chips">${refs}</div>` : ""}
+            </article>
+          `;
+        }).join("");
+      }
+
+      PRESETS.forEach(p => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "preset-btn";
+        btn.textContent = p.label;
+        btn.addEventListener("click", () => {
+          input.value = p.q;
+          ask(p.q);
+        });
+        presetsEl.appendChild(btn);
+      });
+
+      async function ask(q) {
+        if (!q.trim()) return;
+        statusEl.textContent = "Searching 6,990 Needed Truth articles...";
+        summaryEl.innerHTML = "";
+        resultsEl.innerHTML = "";
+        const apiAvailable = await detectMode();
+        if (apiAvailable) {
+          await askApi(q);
+        } else {
+          await askStatic(q);
+        }
+      }
+
+      form.addEventListener("submit", e => {
+        e.preventDefault();
+        ask(input.value);
+      });
+
+      input.value = PRESETS[0].q;
+      ask(PRESETS[0].q);
+    })();
+  </script>
+</body>
+</html>
