@@ -1,3 +1,9 @@
 {
-  "_comment": "Add manual metadata overrides keyed by article id (e.g. '1932-04-extracts') or filename (e.g. '1932-04-extracts.html'). Supported fields: author, group, title. These will never be overwritten when re-running extract_archive.py."
+  "_comment": "Add manual metadata overrides keyed by article id (e.g. '1932-04-extracts') or filename (e.g. '1932-04-extracts.html'). Supported fields: author, group, title. These will never be overwritten when re-running extract_archive.py.",
+  "2017-07-bible-wide-prophecies-part-3": {
+    "author": "Ntido, Fred"
+  },
+  "2020-04-warfare-on-many-fronts": {
+    "author": "Ntido, Fred"
+  }
 }
