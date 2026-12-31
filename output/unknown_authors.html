@@ -165,7 +165,7 @@
             <tr data-id="${esc(r.id)}" class="${val.trim() ? "assigned" : ""}">
               <td class="yr"><strong>${esc(r.year)}</strong><br>pp. ${esc(r.pages)}</td>
               <td class="title">
-                <a href="${esc(r.href)}" target="_blank" rel="noopener">${esc(r.title)}</a>
+                <a href="${esc(r.href)}">${esc(r.title)}</a>
                 ${r.snippet ? `<div class="snip">${esc(r.snippet)}...</div>` : ""}
               </td>
               <td class="yr">${esc(r.group)}</td>
@@ -212,9 +212,44 @@
         assigned = {}; save(); render();
       });
 
-      [searchEl, yrFromEl, yrToEl, onlyAssignedEl].forEach(el => el.addEventListener("input", render));
-      onlyAssignedEl.addEventListener("change", render);
+      const STATE_KEY = "nt_unknown_filter_state_v1";
+      const tableWrap = document.querySelector(".table-wrap");
+
+      function saveState() {
+        try {
+          sessionStorage.setItem(STATE_KEY, JSON.stringify({
+            q: searchEl.value,
+            yf: yrFromEl.value,
+            yt: yrToEl.value,
+            onlyA: onlyAssignedEl.checked,
+            scroll: tableWrap ? tableWrap.scrollTop : 0,
+          }));
+        } catch (_) {}
+      }
+
+      try {
+        const st = JSON.parse(sessionStorage.getItem(STATE_KEY) || "null");
+        if (st && typeof st === "object") {
+          if (typeof st.q === "string") searchEl.value = st.q;
+          if (typeof st.yf === "string") yrFromEl.value = st.yf;
+          if (typeof st.yt === "string") yrToEl.value = st.yt;
+          if (typeof st.onlyA === "boolean") onlyAssignedEl.checked = st.onlyA;
+        }
+      } catch (_) {}
+
+      tbody.addEventListener("click", e => {
+        if (e.target.closest("a")) saveState();
+      });
+
+      [searchEl, yrFromEl, yrToEl, onlyAssignedEl].forEach(el => el.addEventListener("input", () => { saveState(); render(); }));
+      onlyAssignedEl.addEventListener("change", () => { saveState(); render(); });
       render();
+      try {
+        const st = JSON.parse(sessionStorage.getItem(STATE_KEY) || "null");
+        if (st && st.scroll > 0 && tableWrap) {
+          setTimeout(() => { tableWrap.scrollTop = st.scroll; }, 0);
+        }
+      } catch (_) {}
     })();
   </script>
 </body>
