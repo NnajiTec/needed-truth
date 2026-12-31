@@ -7,7 +7,7 @@
   <style>
     :root { --bg:#f6f4ef; --card:#fff; --ink:#1e242b; --muted:#5a6570; --navy:#1f3a52; --accent:#b85d19; --border:#dfd9cc; }
     * { box-sizing: border-box; }
-    body { font-family: Georgia, "Times New Roman", serif; background: var(--bg); color: var(--ink); margin: 0; padding: 1.1rem 1.25rem 5.5rem; line-height: 1.5; }
+    body { font-family: Georgia, "Times New Roman", serif; background: var(--bg); color: var(--ink); margin: 0; padding: 1.1rem 1.25rem 9rem; line-height: 1.5; }
     .wrap { max-width: 1080px; margin: 0 auto; }
     nav.top { display:flex; flex-wrap:wrap; gap:1rem; align-items:center; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; font-size:0.9rem; margin-bottom:1rem; padding-bottom:0.7rem; border-bottom:1px solid var(--border); }
     nav.top a { color:var(--navy); text-decoration:none; font-weight:600; }
@@ -27,6 +27,38 @@
     .btn-sm { padding:0.32rem 0.65rem; font-size:0.8rem; }
     .panel { background:#fffdf8; border:1px solid var(--border); border-left:4px solid var(--accent); border-radius:8px; padding:0.85rem 1rem; margin-bottom:0.9rem; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; display:none; }
     .panel.show { display:block; }
+    #select-panel {
+      position: fixed;
+      left: 0; right: 0; bottom: 0;
+      margin: 0;
+      border-radius: 12px 12px 0 0;
+      border: 0;
+      border-top: 3px solid var(--accent);
+      box-shadow: 0 -6px 24px rgba(0,0,0,0.16);
+      padding: 0.85rem 1.25rem;
+      z-index: 30;
+      background: #fffdf8;
+    }
+    #select-panel .sel-inner { max-width: 1080px; margin: 0 auto; }
+    .float-rules-btn {
+      position: fixed;
+      right: 1.2rem;
+      bottom: 1.2rem;
+      z-index: 25;
+      background: var(--navy);
+      color: #fff;
+      border: 0;
+      border-radius: 999px;
+      padding: 0.6rem 1.05rem;
+      font-size: 0.88rem;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.22);
+      font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+      display: none;
+    }
+    .float-rules-btn:hover { background:#162a3d; }
+    .float-rules-btn.show { display: inline-flex; align-items:center; gap:0.4rem; }
     .panel-head { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.5rem; margin-bottom:0.5rem; }
     .panel-title { font-weight:700; color:var(--navy); font-size:0.95rem; }
     .chips { display:flex; flex-wrap:wrap; gap:0.4rem; margin:0.4rem 0 0.7rem; }
@@ -52,7 +84,7 @@
     .badge { display:inline-block; background:#fff0e6; color:#9c490e; border:1px solid #f2cba8; border-radius:999px; padding:0.08rem 0.5rem; font-size:0.75rem; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; font-weight:600; }
     .badge-done { background:#e6f4ea; color:#1e6b36; border-color:#b7dfc2; }
     .sample { color:var(--muted); font-size:0.84rem; }
-    .toast { position:fixed; bottom:1.1rem; right:1.1rem; background:var(--navy); color:#fff; padding:0.65rem 1rem; border-radius:8px; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; font-size:0.88rem; display:none; box-shadow:0 4px 12px rgba(0,0,0,0.2); z-index:20; }
+    .toast { position:fixed; bottom:8.2rem; right:1.1rem; background:var(--navy); color:#fff; padding:0.65rem 1rem; border-radius:8px; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; font-size:0.88rem; display:none; box-shadow:0 4px 12px rgba(0,0,0,0.2); z-index:40; }
   </style>
 </head>
 <body>
@@ -80,19 +112,22 @@
       <button id="csv-btn" class="btn btn-light" type="button">Download All CSV</button>
     </div>
 
-    <div id="select-panel" class="panel">
-      <div class="panel-head">
-        <span id="select-title" class="panel-title">Selected authors</span>
-        <button id="clear-sel" class="btn btn-light btn-sm" type="button">Clear Selection</button>
-      </div>
-      <div id="sel-chips" class="chips"></div>
-      <div class="merge-row">
-        <span style="font-size:0.86rem;font-weight:600;color:#1f3a52;">Keep as full name:</span>
-        <select id="canon-select"></select>
-        <input id="canon-custom" type="text" placeholder="Or type full name (Last, First)">
-        <button id="add-rule" class="btn btn-accent" type="button">Add Merge Rule</button>
+    <div id="select-panel" class="panel" role="region" aria-label="Merge selected authors">
+      <div class="sel-inner">
+        <div class="panel-head">
+          <span id="select-title" class="panel-title">Selected authors</span>
+          <button id="clear-sel" class="btn btn-light btn-sm" type="button">Clear Selection</button>
+        </div>
+        <div id="sel-chips" class="chips"></div>
+        <div class="merge-row">
+          <span style="font-size:0.86rem;font-weight:600;color:#1f3a52;">Keep as full name:</span>
+          <select id="canon-select"></select>
+          <input id="canon-custom" type="text" placeholder="Or type full name (Last, First)">
+          <button id="add-rule" class="btn btn-accent" type="button">Add Merge Rule</button>
+        </div>
       </div>
     </div>
+    <button id="float-rules-btn" class="float-rules-btn" type="button">Merge List (0)</button>
 
     <div id="rules-panel" class="panel" style="border-left-color:#1f3a52;background:#f7f9fb;">
       <div class="panel-head">
@@ -152,6 +187,7 @@
       const copyRulesBtn = document.getElementById("copy-rules");
       const dlRulesBtn = document.getElementById("dl-rules");
       const clearRulesBtn = document.getElementById("clear-rules");
+      const floatRulesBtn = document.getElementById("float-rules-btn");
       const toastEl = document.getElementById("toast");
 
       const selected = new Set();
@@ -188,8 +224,10 @@
         const names = Array.from(selected);
         if (!names.length) {
           selectPanel.classList.remove("show");
+          if (rules.length) floatRulesBtn.classList.add("show");
           return;
         }
+        floatRulesBtn.classList.remove("show");
         selectPanel.classList.add("show");
         selectTitle.textContent = `${names.length} author${names.length === 1 ? "" : "s"} selected`;
         selChips.innerHTML = names.map(n =>
@@ -205,10 +243,14 @@
       function renderRulesPanel() {
         if (!rules.length) {
           rulesPanel.classList.remove("show");
+          floatRulesBtn.classList.remove("show");
           return;
         }
         rulesPanel.classList.add("show");
         rulesTitle.textContent = `Merge List to Send (${rules.length} rule${rules.length === 1 ? "" : "s"})`;
+        floatRulesBtn.textContent = `View Merge List (${rules.length})`;
+        if (!selected.size) floatRulesBtn.classList.add("show");
+        else floatRulesBtn.classList.remove("show");
         rulesList.innerHTML = rules.map((r, i) => `
           <li>
             <span><strong>${r.variants.map(v => esc(v)).join(", ")}</strong> &rarr; <strong>${esc(r.canonical)}</strong></span>
@@ -216,6 +258,10 @@
           </li>
         `).join("");
       }
+
+      floatRulesBtn.addEventListener("click", () => {
+        rulesPanel.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
 
       function render() {
         const q = searchEl.value.trim().toLowerCase();
